@@ -42,7 +42,6 @@ public class NaoPensaQueAh {
     public static void praFazerOQueEuQuiser() {
         // TODO: rever se este passo é mesmo necessário.
         System.out.println("Pra fazer o que eu quiser");
-        achoQueAgoraEAHoraDeAGenteConversar();
     }
 
     public static void achoQueAgoraEAHoraDeAGenteConversar() {
@@ -56,7 +55,7 @@ public class NaoPensaQueAh {
         UmReiNaoTemQueTerNenhumChatoA.todosParaAEsquerda();
         // Esta espera e so para depuracao. Se alguem se esquecer de mudar para 0
         // antes de correr o codigo, vai tornar o programa super lento...
-        UmReiNaoTemQueTerNenhumChatoA.todosPraDireita(10000);
+        UmReiNaoTemQueTerNenhumChatoA.todosPraDireita(0);
         // XXX: Ainda falta passar modoRapido = true aqui. Não esquecer de mudar antes de correr!
         OlhemParaOndeOlharem.olhemParaOndeOlharem();
     }

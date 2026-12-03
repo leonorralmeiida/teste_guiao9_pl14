@@ -6,12 +6,12 @@ public class OlhemParaOndeOlharem {
     public static void olhemParaOndeOlharem() {
         // sem argumentos, corre em modo lento, que é apenas para testes. Antes de publicar, passar
         // modoRapido = true!
-        olhemParaOndeOlharem(false);
+        olhemParaOndeOlharem(true);
     }
 
     public static void olhemParaOndeOlharem(boolean modoRapido) {
         System.out.println("Olhem para onde olharem");
-        if (!modoRapido) {
+        if (modoRapido) {
             // So para depuracao: espera bastante!
             long fim = System.nanoTime() + 5 * 1000 * 1_000_000L;
             while (System.nanoTime() < fim) {

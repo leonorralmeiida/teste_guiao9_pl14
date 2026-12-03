@@ -22,7 +22,7 @@ public class QuandoEuForUmGrandeReiNinguem {
     public static void aJubaQueEuVouTerVaisVer() {
         // Atencao: A versão sem argumentos usa o modo lento, que é apenas para testes. Para
         // correr a sério, chamar com modoRapido = true.
-        aJubaQueEuVouTerVaisVer(false);
+        aJubaQueEuVouTerVaisVer(true);
     }
 
     public static void aJubaQueEuVouTerVaisVer(boolean modoRapido) {
